@@ -1,0 +1,3 @@
+{"query":"LangGraph LLM","expected_ids":["sample-ai-002"]}
+{"query":"PostgreSQL Redis","expected_ids":["sample-backend-001","sample-data-003"]}
+{"query":"React TypeScript","expected_ids":["sample-fullstack-004"]}

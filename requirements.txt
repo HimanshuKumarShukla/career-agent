@@ -1,3 +1,2 @@
-fastapi>=0.115,<1.0
-pydantic>=2.10,<3.0
-uvicorn[standard]>=0.32,<1.0
+# Compatibility entry point for environments that do not install from pyproject.toml.
+-e .

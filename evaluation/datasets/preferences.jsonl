@@ -1,0 +1,3 @@
+{"message":"I want remote backend engineer internships using Python and FastAPI in Bengaluru","expected":{"target_roles":["Backend Engineer"],"preferred_locations":["Bengaluru"],"skills":["Python","FastAPI"],"remote_preference":"remote","experience_level":"internship"}}
+{"message":"Remember SQL and PostgreSQL; I prefer Hyderabad","expected":{"preferred_locations":["Hyderabad"],"skills":["SQL","PostgreSQL"]}}
+{"message":"My minimum salary is 12 LPA","expected":{"minimum_salary":1200000}}

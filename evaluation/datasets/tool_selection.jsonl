@@ -1,0 +1,7 @@
+{"message":"Find Python backend internships","expected_intent":"search_jobs"}
+{"message":"Recommend the best matches for me","expected_intent":"recommend_jobs"}
+{"message":"Save sample-ai-002","expected_intent":"save_job"}
+{"message":"Compare sample-ai-002 vs sample-backend-001","expected_intent":"compare_jobs"}
+{"message":"Explain match for sample-ai-002","expected_intent":"explain_match"}
+{"message":"Remember that I prefer remote AI engineer internships","expected_intent":"update_preferences"}
+{"message":"What can you do?","expected_intent":"general"}
